@@ -1,7 +1,7 @@
 'use client'
 
 import { useEffect, useState } from 'react'
-import { faUserTie, faChartLine, faBriefcase, faBrain, faUsers, faCode, faMicrochip, faPhone, faShieldHalved, faGlobe, faVideo, faMobileScreen } from '@fortawesome/free-solid-svg-icons'
+import { faUserTie, faChartLine, faBriefcase, faBrain, faUsers, faCommentDots, faMicrochip, faLayerGroup, faShieldHalved, faGlobe, faVideo, faMobileScreen } from '@fortawesome/free-solid-svg-icons'
 import { faGithub } from '@fortawesome/free-brands-svg-icons'
 import CyberpunkCard from './utils/cyberpunk-card'
 import GlitchText from './utils/glitch-text'
@@ -72,12 +72,12 @@ export default function FeaturesBlocks() {
           {/* Portfolio grid */}
           <div className="perspective-container max-w-sm mx-auto grid gap-4 md:gap-8 md:grid-cols-2 lg:grid-cols-3 items-stretch md:max-w-2xl lg:max-w-none stagger-fade-in">
             <CyberpunkCard
-              title="Crankshaft - AI Sales Engine"
-              description="An end to end solution to verify buyer intent and deliver high-quality live-transfer calls. Features real-time voice analysis and automated CRM integration."
-              icon={faPhone}
+              title="OptionSpace"
+              description="A tool for managing innovation portfolios that helps teams assess ideas and decide what to fund, grow, or stop."
+              icon={faLayerGroup}
               color="cyan-600"
               extraLinks={[
-                { label: 'Website', href: 'https://www.crankshaft.ai/', icon: faGlobe },
+                { label: 'Website', href: 'https://optionspace.dataadvisor.io', icon: faGlobe },
               ]}
               delay={100}
             />
@@ -130,7 +130,7 @@ export default function FeaturesBlocks() {
               icon={faChartLine}
               color="green-600"
               extraLinks={[
-                { label: 'App', href: 'https://www.startupsim.pro/', icon: faMobileScreen },
+                { label: 'App', href: 'https://startup-sim-theta.vercel.app/', icon: faMobileScreen },
               ]}
               delay={500}
             />
@@ -145,11 +145,6 @@ export default function FeaturesBlocks() {
                   label: 'App',
                   href: 'https://www.aimm.me/',
                   icon: faMobileScreen,
-                },
-                {
-                  label: 'GitHub',
-                  href: 'https://github.com/screwyforcepush/AIMM',
-                  icon: faGithub,
                 },
               ]}
               delay={600}
@@ -167,14 +162,15 @@ export default function FeaturesBlocks() {
             />
 
             <CyberpunkCard
-              title="Research and Blog Generation Pipeline"
-              description="An automated pipeline for research aggregation and blog content generation, streamlining the content creation process."
-              icon={faCode}
+              title="Annotated Feedback"
+              description="A feedback widget that lets users annotate screenshots and share visual feedback with developers and AI agents."
+              icon={faCommentDots}
               color="indigo-600"
               extraLinks={[
+                { label: 'Video', href: 'https://lnkd.in/p/gF7zkgem', icon: faVideo },
                 {
                   label: 'GitHub',
-                  href: 'https://github.com/screwyforcepush/linkedpost',
+                  href: 'https://github.com/screwyforcepush/annotated-feedback',
                   icon: faGithub,
                 },
               ]}
