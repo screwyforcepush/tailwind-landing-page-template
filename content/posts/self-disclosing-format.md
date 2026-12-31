@@ -27,7 +27,7 @@ This post in its own slots:
 - Trigger: a model is handed a page from this site.
 - Learning: the spec is the whole position set of the page.
 - Nearest wrong: spec = summary of the narrative. spec = instructions to the model.
-- Boundary: one operator, his own system, 2023→. ¬benchmark. ¬claim about other systems.
+- Boundary: one operator, his own system. ¬benchmark. ¬claim about other systems.
 - Application: this page. Routes: spec+narrative | spec | narrative.
 - Benefit: unmeasured, first post. Planned test: fresh model, spec vs spec+narrative, count wrong readings.
 
